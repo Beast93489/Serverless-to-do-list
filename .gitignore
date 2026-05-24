@@ -1,0 +1,21 @@
+# Local task database
+local_tasks_db.json
+
+# Python bytecode and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# AWS SAM build directory
+.aws-sam/
